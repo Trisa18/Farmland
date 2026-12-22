@@ -1,0 +1,19 @@
+# Node
+node_modules/
+frontend/build/
+
+# Python
+**/__pycache__/
+*.pyc
+
+# Environment files
+.env
+backend/.env
+frontend/.env
+
+# Local SQLite databases
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
